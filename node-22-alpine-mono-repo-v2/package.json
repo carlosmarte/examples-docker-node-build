@@ -1,0 +1,19 @@
+{
+  "name": "node-22-alpine-mono-repo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspace=@mono/server",
+    "start": "npm run start --workspace=@mono/server",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "npm": "^10.0.0"
+  }
+}
